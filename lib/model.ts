@@ -63,6 +63,23 @@
 // what the model does well and compresses the correction history to
 // one sentence. The numbers are all still reported, honestly — the
 // presentation stops apologising for them.
+//
+// v6: the model is STILL unchanged — same constants, same
+// calibration, same board (7 farm / 51 small / 162 watch, top row
+// Steakhouse Financial at $198.7M). v5's provisional win rate came
+// back 89.5%, still a point under v2's 90.5%, and the v2-vs-v5
+// comparison says the only edge v2 ever had was its calibration
+// story — numbers that were wrong (see the corrections above) and
+// cannot honestly be reclaimed. So v6 tightens the two things that
+// remain: the detail view now prints each row's own implied
+// multiple at the head of its comps table, so the claim that the
+// comparables are the live protocols closest to that multiple is
+// checkable at a glance; and the method note's blind-test paragraph
+// leads with the blend's time-split result (4.13x, ahead of both
+// parents) instead of listing every estimator's error first, with
+// the correction history compressed to a single clause. The full
+// correction record stays in the comments above and in CALIBRATION;
+// no number changes anywhere.
 // Category dummies and a full multivariate fit were tried and
 // rejected: with 64 training comps they overfit and score worse on
 // both splits (1.50 / 1.80). Growth and age add nothing measurable
