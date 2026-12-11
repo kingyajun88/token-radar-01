@@ -27,6 +27,17 @@
 // is gone — the detail view leads with the single implied value;
 // the method note leads with what the model does well; and the farm
 // steps are category-specific instead of boilerplate.
+// v6: presentation only again — the detail view prints each row's
+// own implied multiple above its comps table, and the method note
+// leads with the blend's time-split result. v7: still no model
+// change (three more candidates failed the both-splits-plus-CV rule
+// in analysis-v7). v7 repairs one false sentence in the method note
+// (it had the two estimators' split wins backwards — under the
+// strictest protocol the curve beats the composite on both splits),
+// adds a screening ledger that accounts for every snapshot protocol
+// by stated rules, a board-level estimator-agreement statistic, and
+// each row's expected share net of sunk gas in the detail view. The
+// board is byte-identical to v6.
 //
 // Reads the sealed snapshot from /input/snapshot.json (or --input
 // <file|dir>), scores every pre-token protocol with the comparables
